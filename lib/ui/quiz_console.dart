@@ -16,7 +16,7 @@ class QuizConsole {
       String? userNameInput = stdin.readLineSync();
 
       if (userNameInput == null || userNameInput.isEmpty) break;
-      Player player =
+      Player player = 
           players.firstWhere((p) => p.userName == userNameInput, orElse: () {
         Player newPlayer = Player(userName: userNameInput);
         players.add(newPlayer);
